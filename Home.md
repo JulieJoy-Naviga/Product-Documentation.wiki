@@ -21,4 +21,8 @@
 **Example**
 [juliejoys2020@gmail.com](mailto:juliejoys2020@gmail.com)
 
-## Uploading a file in Wiki:
+## Uploading an image file in Wiki:
+1. Upload the image to your GitHub repository. For this: Navigate to the <> Code Menu, choose Upload File option.
+2. Get the raw URL of the image. 
+Use the Markdown image syntax in your wiki page to embed the image.
+![The image file uploaded](https://github.com/JulieJoy-Naviga/Product-Documentation/blob/main/The%20flowers.jpg?raw=true)
