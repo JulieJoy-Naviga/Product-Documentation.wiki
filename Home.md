@@ -22,7 +22,10 @@
 [juliejoys2020@gmail.com](mailto:juliejoys2020@gmail.com)
 
 ## Uploading an image file in Wiki:
-1. Upload the image to your GitHub repository. For this: Navigate to the <> Code Menu, choose Upload File option.
-2. Get the raw URL of the image. 
-Use the Markdown image syntax in your wiki page to embed the image.
+1. Upload the image to your GitHub repository. For this: Navigate to the <> Code Menu. Click the + button adjacent to the '<> Code' button. Choose the option 'Upload Files' from the drop-down.
+2. Get the raw URL of the image. For this: Navigate to the image in the GitHub repository. Right-click on the image file and copy the image link. 
+3. Use the Markdown image syntax in the wiki page to embed the image.
+**Syntax:**
+!{Description of the image}(image raw link)
+**Example:**
 ![The image file uploaded](https://github.com/JulieJoy-Naviga/Product-Documentation/blob/main/The%20flowers.jpg?raw=true)
