@@ -1,6 +1,9 @@
-# Welcome to the Product-Documentation wiki!
-## How to create a Table in markdown?
+# Table of Contents
+1. [How to create a Table in markdown?](#how-to-create-a-table-in-markdown)
+2. [Creating a Mail Link](#Creating-a-Mail-Link)
+3. [Uploading an image file in Wiki](#Uploading-an-image-file-in-Wiki)
 
+## Creating a Table in markdown
 **Syntax:**
 | Col1 heading | Col2 heading | Col 3 heading |
 -- | -- | -- |
@@ -29,3 +32,20 @@
 !{Description of the image}(image raw link)
 **Example:**
 ![The image file uploaded](https://github.com/JulieJoy-Naviga/Product-Documentation/blob/main/The%20flowers.jpg?raw=true)
+
+## Inserting YouTube Video link
+Inserting a YT video link is a bit tricky. An HTML snippet will do the job.
+The thumbnail of the YT video can be created as follows:
+1. Identify the YouTube video ID from the video URL. Tip: The code after "v=" in the YT URL is the unique video ID.
+2. Construct the thumbnail URL using the appropriate format. The format could be Default, Medium Quality, High quality, Standard resolution, or Maximum resolution.
+3. Embed the thumbnail image in the GitHub wiki page using Markdown. 
+
+**Syntax for medium quality:**
+![Alt text](https://img.youtube.com/vi/VIDEO_ID/mqdefault.jpg)
+
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=wEpeTyazaKI">
+  <img src="https://img.youtube.com/vi/wEpeTyazaKI/mqdefault.jpg">
+</a>
+</div>
+
