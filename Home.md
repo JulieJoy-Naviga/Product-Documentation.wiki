@@ -1,7 +1,7 @@
 # Welcome to the Product-Documentation wiki!
 ## How to create a Table in markdown?
 
-**The syntax:**
+**Syntax:**
 | Col1 heading | Col2 heading | Col 3 heading |
 -- | -- | -- |
 | Col1 Text | Col2 Text | Col 3 Text | 
@@ -14,4 +14,11 @@
 | Task | Use it to provide instructional information, answering the question, "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values or additional information" |
 
-### Heading 3
+## Creating a Mail Link
+**Syntax:**
+[mail text](mailto:email address)
+
+**Example**
+[juliejoys2020@gmail.com](mailto:juliejoys2020@gmail.com)
+
+## Uploading a file in Wiki:
