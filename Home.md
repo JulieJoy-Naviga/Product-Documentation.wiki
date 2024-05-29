@@ -27,11 +27,13 @@
 ## Uploading an image file in Wiki:
 1. Upload the image to your GitHub repository. For this: Navigate to the <> Code Menu. Click the + button adjacent to the '<> Code' button. Choose the option 'Upload Files' from the drop-down.
 2. Get the raw URL of the image. For this: Navigate to the image in the GitHub repository. Right-click on the image file and copy the image link. 
-3. Use the Markdown image syntax in the wiki page to embed the image.
+3. On the wiki page, type in the Markdown image syntax. This will embed the image.
+
 **Syntax:**
 !{Description of the image}(image raw link)
+
 **Example:**
-![The image file uploaded](https://github.com/JulieJoy-Naviga/Product-Documentation/blob/main/The%20flowers.jpg?raw=true)
+![Beautiful flowers](https://github.com/JulieJoy-Naviga/Product-Documentation/blob/main/The%20flowers.jpg?raw=true)
 
 ## Inserting YouTube Video link
 Inserting a YT video link is a bit tricky. An HTML snippet will do the job.
